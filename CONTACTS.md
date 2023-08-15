@@ -1,4 +1,4 @@
-# SOLEN
+
 
 * Wilfrid GUILLAUME :  wilfrid.guillaume@solis.nc
 * Aurelien FOURNET : aurelien.fournet@tropic.nc
